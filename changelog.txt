@@ -1,3 +1,15 @@
+Version 1.1.67
++ Alt+Enter: con dos monitores, el juego se queda en el monitor donde estás jugando
++ Viajes: los personajes muertos ya pueden viajar
++ Items newbie: ya no se caen al morir
++ Duelos: mientras estás en duelo no se abre el panel de otros jugadores
++ Canje de torneo: pide confirmación antes de gastar los puntos
++ Canje de torneo: se agrega la Espada de Invocación (druida) por 250 puntos; el herrero ya no la vende
++ Anvilmar: la Viuda Negra ya no aparece en la ciudad
++ Barcos: la Galera pide nivel 40 y el Galeón nivel 50
++ Herrería: ya se puede fabricar la Espada Mata Dragones
++ Gráficos: arreglada la cabeza de las túnicas de 3ra jerarquía de Mago y Druida
+
 Version 1.1.66
 + Jinete de la Niebla: mucho más rápido, golpea y lanza hechizos sin parar y embiste más seguido; aura nueva
 + Dioses: lanzan hechizos con menos insistencia y sus ataques de zona son más fuertes y seguidos
