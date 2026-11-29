@@ -1,3 +1,6 @@
+Version 1.1.69
++ Actualizador: nuevo servidor de descargas. Se actualiza solo, no hay que hacer nada
+
 Version 1.1.68
 + Vida extra: vuelve a funcionar como antes, con la vida base de antes
 + Oficios: recetas de Casco Imperial, Daga Quodar, Flecha +2 y Vara Dorada; sastrería sin costo de oro
