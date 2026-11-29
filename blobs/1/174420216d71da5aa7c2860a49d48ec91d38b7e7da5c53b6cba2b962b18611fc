@@ -1,0 +1,63 @@
+' GENERADO por herramientas\scratch-tools\datos-cliente\actualizar.js desde las salidas reales (.inf). NO editar a mano.
+' Para quitar una marca: borrarla en el editor del mapa del mundo (queda en MundoMapaOcultos.dat) o excluir el mapa en config.json.
+P|1|58|38|1|86|Catacumbas
+P|18|59|35|1|83|Catacumbas
+P|20|56|21|1|88|Catacumbas
+P|30|43|90|2|37|Bosque Nevado
+P|30|64|90|2|37|Bosque Nevado
+P|37|54|57|1|30|Dungeon Helada
+P|40|46|54|1|80|Pirámide de Inthak
+P|66|14|26|1|121|Castillo Hundido P1
+P|70|51|51|1|97|Dungeon Leric
+P|72|39|37|1|117|Cueva de Osos
+P|79|74|8|2|70|Isla Leric
+P|79|52|71|1|99|Dungeon Leric 3P
+P|80|46|90|2|40|Pirámide de Inthak
+P|83|58|10|2|18|Cercanias de Tanaris
+P|83|9|47|1|84|Catacumbas
+P|84|92|47|1|83|Catacumbas
+P|84|42|7|1|85|Catacumbas
+P|84|42|94|1|87|Catacumbas
+P|85|42|94|1|84|Catacumbas
+P|85|46|7|1|86|Catacumbas
+P|86|54|17|2|1|Afueras de Kahlimdor
+P|86|46|94|1|85|Catacumbas
+P|87|42|7|1|84|Catacumbas
+P|87|9|74|1|88|Catacumbas
+P|88|22|94|2|20|Afueras de Anvilmar
+P|88|92|74|1|87|Catacumbas
+P|97|49|94|2|70|Isla Leric
+P|97|43|16|1|98|Dungeon Leric 2P
+P|98|49|94|1|97|Dungeon Leric
+P|98|43|16|1|99|Dungeon Leric 3P
+P|99|43|16|1|79|Dungeon Leric
+P|99|49|94|1|98|Dungeon Leric 2P
+P|112|90|30|1|113|Dungeon Infernal
+P|112|21|68|2|116|Volcan de Ruvendel
+P|113|90|50|1|114|Dungeon Infernal
+P|116|51|55|1|112|Dungeon Infernal
+P|117|61|92|2|72|Bosque de Ruvendel
+P|121|83|14|2|66|Mar
+P|121|23|48|1|122|Castillo Hundido P2
+P|122|23|51|1|121|Castillo Hundido P1
+P|122|50|82|1|123|Sala del Trono
+P|123|50|63|1|122|Castillo Hundido P2
+P|137|47|75|1|138|Minas Abandonadas P2
+P|137|51|17|2|140|Entrada a las Minas
+P|138|51|17|1|137|Minas Abandonadas P1
+P|138|47|75|1|139|Minas Abandonadas P3
+P|139|51|17|1|138|Minas Abandonadas P2
+P|140|77|27|1|137|Minas Abandonadas P1
+P|142|40|18|1|73|Entrada al Dungeon
+P|142|46|20|1|112|Dungeon Infernal
+P|142|34|20|1|121|Castillo Hundido P1
+P|142|48|18|1|138|Minas Abandonadas P2
+P|149|16|11|1|158|Atlantis 1er Piso
+P|158|16|94|2|149|Lago del Norte
+P|158|51|7|1|159|Atlantis 2do Piso
+P|159|51|94|1|158|Atlantis 1er Piso
+P|177|49|93|1|178|Grieta del Volcán
+P|178|46|7|1|177|Cámara Magmática
+P|178|15|94|2|179|Este de Bargomaud
+P|179|76|9|1|178|Grieta del Volcán
+P|182|51|94|1|158|Atlantis 1er Piso
