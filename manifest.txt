@@ -1,4 +1,4 @@
-version=1.1.67
+version=1.1.68
 #full=manifest-full.txt
 Updater.upd|081a1cc98fdf31c67b21b2057d32515549f2c3132f47fdfd24236205f9d160c0|249856
-#sig=OkdJSTOCuhGFJjgcfTIBuMD4wsouxT+SeSQ9wk5tBXxgQQU6BQaRY8fIcmcamTGK4og+Uju7i+RKdHw29pGLRQ==
+#sig=vtQs9k+SCmBHbBAGGmP8xg3QsfpxzPjI+Ing1HhnAEkmf3StgdyeOqDE2t8nnq4heTWx3k4aWr0l0DYao0ReJA==

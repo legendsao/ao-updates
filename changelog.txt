@@ -1,3 +1,16 @@
+Version 1.1.68
++ Vida extra: vuelve a funcionar como antes, con la vida base de antes
++ Oficios: recetas de Casco Imperial, Daga Quodar, Flecha +2 y Vara Dorada; sastrería sin costo de oro
++ Objetos de newbie: no se pueden pasar a otros jugadores ni tirar al piso
++ Duelos, parejas y desafíos: corregidos errores al abandonar, desconectarse o reiniciar
++ Guerra, torneos, party y quests: varios errores corregidos
++ Comercio, banco, subasta y objetos: errores corregidos y seguridad reforzada
++ Cuenta: ya no se puede crear una cuenta o contraseña que después no sirva para entrar
++ Tienda: "Mi clase" filtra bien
++ Bestiario y mapa del mundo: criaturas, objetos, escaleras y portales que faltaban
++ Pantalla: hechizos que se cortaban con los árboles, NPC tapados, paneles y teclado
++ Entrenamiento: correcciones en el macro
+
 Version 1.1.67
 + Alt+Enter: con dos monitores, el juego se queda en el monitor donde estás jugando
 + Viajes: los personajes muertos ya pueden viajar
